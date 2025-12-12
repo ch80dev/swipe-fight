@@ -1,0 +1,83 @@
+.cell {
+    width: 85px;
+    height: 85px;
+    
+    float:left;
+    text-align:center; 
+    font-size: 75px;
+}
+.cell:not(.core):not(.kill_spot):not(.player){
+    border: 1px grey dotted;
+    padding: 4px;
+}
+.kill_spot{
+    border: 5px #17d7e0 dashed;   
+}
+
+.core{
+    background-color: #ff5733;
+    border: 5px #17d7e0  dashed;   
+}
+
+
+.core.left{
+    border-left: 1px grey dotted;
+    padding-left: 4px;
+}
+
+.core.right{
+    border-right: 1px grey dotted;
+    padding-right: 4px;
+}
+
+.core.up{
+    border-top: 1px grey dotted;
+    padding-top: 4px;
+}
+
+.core.down{
+    border-bottom: 1px grey dotted;
+    padding-bottom: 4px;
+}
+.core_trail{
+    background-color: #ffb199;
+}
+
+.mid{
+    background-color: #28a745;
+}
+.mid_trail{
+    background-color: #a8e6a3;
+}
+.player{
+    background-color: #17d7e0;
+    border: 5px grey solid;
+}
+.player_attacked{
+    background-color: #ff2bb3 ;
+}
+.player_suppressed{
+    background-color: #ffe066;
+}
+.player_trail{
+    background-color: #9ef2f5;
+}
+.player_hit_trail{
+    background-color: #ffd52b;
+}
+
+.row{
+    clear: both;
+}
+
+.shield{
+    background-color: #2a4dff;
+}
+
+.shield_trail{
+    background-color: #99b3ff;
+}
+
+.spawning{
+    background-color: #b07cff;
+}

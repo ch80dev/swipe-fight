@@ -1,0 +1,15 @@
+indicate with an x what kills an enemy
+
+
+press space and hover to draw line instead of clikcing each thing - ideally you should swipe
+
+you shouldn't be able to stop in the first part of the trail of any other enemy besides mid
+
+you should be able to enter the mid kill spot directly from the damaging endpoint( 2nd trail to 1st )
+
+change kill_zone border for mid  (if facing horizontally - border top and bottom if vertical, border left and right)
+
+if an enemy cannot move on the map, then no enemies will spawn next turn (remove about to spawn as well)
+
+BUG
+enemies if they're behind you and you'e on the border, they can do a move that way despite it only being one space and not two.

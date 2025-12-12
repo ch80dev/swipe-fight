@@ -1,0 +1,20 @@
+#top{
+    text-align: center;
+    font-size: 30px;
+}
+.bonus_heart{
+    background-color: #ff4fd6;
+
+}
+.empty_heart{
+    color: lightgray;
+}
+
+.full_heart{
+    color: red;
+}
+
+.threat_heart{
+    color: #ffc300;
+
+}
